@@ -9,17 +9,12 @@ Funcionalidade: Login na plataforma
     Dado que estou na página "Minha Conta" da EBAC-SHOP
 
   Cenário: Login realizado com sucesso ao inserir dados válidos
-    Quando eu preencho o campo "Username or email address" com "cliente@ebac.com"
-    E eu preencho o campo "Password" com "SenhaValida123"
-    E eu clico no botão "LOGIN"
+    Quando eu preencho o campo "Username or email address" com "cliente@ebac.com", o campo "Password" com "SenhaValida123" e clico no botão "LOGIN"
     Então devo ser direcionado para a tela de checkout
 
   Esquema do Cenário: Tentativa de login com um dos campos inválidos exibe mensagem de alerta
-    Quando eu preencho o campo "Username or email address" com "<usuario>"
-    E eu preencho o campo "Password" com "<senha>"
-    E eu clico no botão "LOGIN"
-    Então devo visualizar a mensagem de alerta "Usuário ou senha inválidos"
-    E não devo ser direcionado para a tela de checkout
+    Quando eu preencho o campo "Username or email address" com <usuario>, o campo "Password" com <senha> e clico no botão "LOGIN"
+    Então devo visualizar a mensagem de alerta "Usuário ou senha inválidos" e não devo ser direcionado para a tela de checkout
 
     Exemplos:
       | usuario           | senha           |
